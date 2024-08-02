@@ -1,5 +1,4 @@
-![employee disputes](file:///C:/Users/pc/Desktop/0x0.webp)
-
+![](file:///C:/Users/pc/Desktop/0x0.webp)
 
 Trust is a fundamental component of any successful workplace. It fosters collaboration, improves communication, and enhances overall job satisfaction. Here's how to build and maintain trust in employee relations and avoid [employee disputes](https://www.humanxhr.com.au/services/employee-relations/workplace-disputes) bu HR agency HumanX:
 ## 1. Lead by Example
