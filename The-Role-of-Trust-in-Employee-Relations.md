@@ -2,6 +2,8 @@
 ![image](https://github.com/user-attachments/assets/3abfcc71-cd34-4b87-b105-63368468a823)
 
 Trust is a fundamental component of any successful workplace. It fosters collaboration, improves communication, and enhances overall job satisfaction. Here's how to build and maintain trust in employee relations and avoid [employee disputes](https://www.humanxhr.com.au/services/employee-relations/workplace-disputes) bu HR agency HumanX:
+***
+
 ## 1. Lead by Example
 Trust starts at the top. Leaders should model the behaviour they expect from their employees. Demonstrating integrity, honesty, and transparency sets a positive tone for the entire organisation.
 ## 2. Communicate Transparently
